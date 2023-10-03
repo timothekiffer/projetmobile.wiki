@@ -5,7 +5,7 @@ Le projet se nomme Défi entre Amis!
 Simple mais efficace.
 
 Notre slogan: 
-* "Défi tes potes dans des défis proposés par vous pour vous".
+* "Défie tes potes dans des défis proposés par vous pour vous".
 * "Mets du fun dans ta vie !"
 * "Rends ta vie plus fun !"
 
