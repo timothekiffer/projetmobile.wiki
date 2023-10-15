@@ -22,6 +22,9 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 ### b) Les utilisateurs cibles
 ### c) Les applications dérivées
 * Action ou Vérité
+Action ou Vérité est un jeu de société informel dans lequel les participants choisissent entre répondre à une question ou accomplir un gage, l'intérêt du jeu résidant dans le caractère tout aussi embarrassant de l'un ou l'autre des choix.
+Points Forts 👍 : Jeu connu des soirées entre amis. Disponible sur web et mobile.
+Points Faibles 👎 : L'aspect Vérité qui ne peut se dissocier du jeu sans changer complètement le concept. Principalement des défis embarrassants. 
 * concurrent 2
 * concurrent 3
 ### d) Notre valeur ajoutée
