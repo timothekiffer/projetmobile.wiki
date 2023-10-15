@@ -2,8 +2,7 @@ Bienvenue sur notre wiki !
 Ici tu vas retrouver tous les renseignements de notre projet de développement mobile ainsi que quelques informations pour nous connaître.
 
 ## 1) Nous connaître
-Le projet se nomme Défi entre Amis! 
-Simple mais efficace.
+Le projet se nomme Défi entre Amis! Simple mais efficace. L'idée nous est venue suite à un week-end de désintégration auquel nous avons participé avec notre école et durant lequel nous pouvions réaliser plusieurs défis. Pour les personnes intéressés par la réalisation de ces défis à la con, le Bureau Des Élèves avait mis en place un Google Sheets pour lister les défis et permettre aux étudiants de rentrer leurs exploits. Nous avons donc penser à pousser l'idée encore plus loin en créant une application de défi pour permettre à tout le monde de s'amuser toute l'année et pourquoi pas défier des gens du monde entier.
 
 Notre slogan: 
 * "Défie tes potes dans des défis proposés par vous pour vous".
