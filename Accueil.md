@@ -1,6 +1,7 @@
 Bienvenue sur notre wiki !
 Ici tu vas retrouver tous les renseignements de notre projet de développement mobile ainsi que quelques informations pour nous connaître.
 
+## 1) Nous connaître
 Le projet se nomme Défi entre Amis! 
 Simple mais efficace.
 
@@ -16,3 +17,15 @@ L'équipe de Dev:
 Timothé Kiffer est un jeune développeur de 23 ans. Il découvre le développement web en 2021 à l'école 3iL. Par la suite il réalise un stage en entreprise où il y découvre les framework web (avec Laravel). L'année suivante il commence son parcours en alternance où il fait ses premiers pas avec le Framework Symfony. Il se forme d'abord en autonomie grâce à Google et Youtube principalement puis intègre une équipe de 4 devs où il y découvre les joies du travail collaboratif avec GitLab. Sa motivation à développer cette application pour le cours de programmation mobile : créer et transformer ses idées en quelque chose de concret.
 
 Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine de l'intégration et des API. Par le passé, il a déjà codé plusieurs fois en mobile, faisant une application de contact en Java et une application de reconnaissance d'images en Flutter dans des projets d'école. Sa partie de prédilection concerne plutôt le Back End en général.
+
+## 2) Informations générales
+### a) Le concept
+### b) Les utilisateurs cibles
+### c) Les applications dérivées
+### d) Notre valeur ajoutée
+
+## 3) Informations techniques
+### a) Le User Flow
+### b) Le "Happy Path"
+### c) Les croquis
+### d) Un exemple de Wireframe
