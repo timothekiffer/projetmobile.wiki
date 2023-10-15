@@ -21,6 +21,9 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 ### a) Le concept
 ### b) Les utilisateurs cibles
 ### c) Les applications dérivées
+* Action ou Vérité
+* concurrent 2
+* concurrent 3
 ### d) Notre valeur ajoutée
 
 ## 3) Informations techniques
