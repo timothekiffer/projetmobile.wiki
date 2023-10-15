@@ -54,7 +54,9 @@ Utilise l'application pour s'inciter mutuellement à marcher/courir
 Action ou Vérité est un jeu de société informel dans lequel les participants choisissent entre répondre à une question ou accomplir un gage, l'intérêt du jeu résidant dans le caractère tout aussi embarrassant de l'un ou l'autre des choix.
 Points Forts 👍 : Jeu connu des soirées entre amis. Disponible sur web et mobile.
 Points Faibles 👎 : L'aspect Vérité qui ne peut se dissocier du jeu sans changer complètement le concept. Principalement des défis embarrassants. 
-* concurrent 2
+* Application Forme
+Points Forts 👍 : Disponible nativement sur Iphone et Apple Watch.
+Points Faibles 👎 : Uniquement des défis sportifs.
 * concurrent 3
 ### d) Notre valeur ajoutée
 
