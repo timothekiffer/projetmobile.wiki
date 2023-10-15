@@ -55,9 +55,13 @@ Action ou Vérité est un jeu de société informel dans lequel les participants
 Points Forts 👍 : Jeu connu des soirées entre amis. Disponible sur web et mobile.
 Points Faibles 👎 : L'aspect Vérité qui ne peut se dissocier du jeu sans changer complètement le concept. Principalement des défis embarrassants. 
 * Application Forme
+Application iOS pour atteindre des objectifs sportifs, suivre sa progression, afficher des exercices terminés et partager son activité avec d’autres personnes pour les défier.
 Points Forts 👍 : Disponible nativement sur Iphone et Apple Watch.
 Points Faibles 👎 : Uniquement des défis sportifs.
-* concurrent 3
+* Clapp
+Application pour lancer des paris entre amis. Celui qui gagne le pari récupère de la monnaie virtuelle lui permettant d'obtenir des cadeaux.
+Points Forts 👍 : L'aspect monnaie dans le jeu.
+Points Faibles 👎 : Disponible uniquement sur Google Play Store. Peu connue.
 ### d) Notre valeur ajoutée
 
 ## 3) Informations techniques
