@@ -20,6 +20,35 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 ## 2) Informations générales
 ### a) Le concept
 ### b) Les utilisateurs cibles
+
+Marc 22 ans Etudiant
+Chicoutimi
+Faiit parti du BDE
+Aime sortir, faire la fête
+Créatif
+
+
+
+Utiliser l'appli pour faire des challenges entre amis.
+
+Il est frustré car il fait souvent des challenges entre amis, mais à aucun endroit il peut noter les exploit de chacun et ils finissent par oublier.
+
+Utilise l'appareil photo pour prendre en photo les exploits mais il n'existe pas d'endroit centralisé.
+
+
+David,40 ans, cadre supp
+New York
+Cadre Supp
+Aime prendre soin de lui et faire des compétitions entre amis
+
+
+Utiliser l'appli pour l'inciter à courir
+
+Il est frustré car il fait souvent des challenges entre amis, mais il n'y a aucun endroit où il peut se comparer aux autres en équipe.
+
+Utilise l'application pour s'inciter mutuellement à marcher/courir
+
+
 ### c) Les applications dérivées
 * Action ou Vérité
 Action ou Vérité est un jeu de société informel dans lequel les participants choisissent entre répondre à une question ou accomplir un gage, l'intérêt du jeu résidant dans le caractère tout aussi embarrassant de l'un ou l'autre des choix.
