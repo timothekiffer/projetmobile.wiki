@@ -5,9 +5,7 @@ Ici tu vas retrouver tous les renseignements de notre projet de développement m
 Le projet se nomme Défi entre Amis! Simple mais efficace. L'idée nous est venue suite à un week-end de désintégration auquel nous avons participé avec notre école et durant lequel nous pouvions réaliser plusieurs défis. Pour les personnes intéressés par la réalisation de ces défis à la con, le Bureau Des Élèves avait mis en place un Google Sheets pour lister les défis et permettre aux étudiants de rentrer leurs exploits. Nous avons donc penser à pousser l'idée encore plus loin en créant une application de défi pour permettre à tout le monde de s'amuser toute l'année et pourquoi pas défier des gens du monde entier.
 
 Notre slogan: 
-* "Défie tes potes dans des défis proposés par vous pour vous".
-* "Mets du fun dans ta vie !"
-* "Rends ta vie plus fun !"
+"Du fun et du challenge".
 
 L'équipe de Dev:
 - Timothé Kiffer
@@ -48,20 +46,20 @@ Faire des défis entre amis et organiser des challenges de groupe.
 
 Il est frustré car il fait souvent des challenges entre amis, mais n'a aucun endroit où il peut noter les exploits de chacun et les challenges finissent vite par être oubliés.
 
-Utilise l'appareil photo pour prendre en photo les exploits et son bloc-note pour noter les points, mais il n'existe pas d'endroit centralisé.
+Utilise l'appareil photo pour prendre en photo les exploits et son bloc-note pour noter les points.
 
 
-David,40 ans, cadre supp
-New York
-Cadre Supp
-Aime prendre soin de lui et faire des compétitions entre amis
+David
+Cadre supérieur
+40 ans
+New-York
+Aime prendre soin de lui et a l'esprit de compétition
 
+Challenger ses collègues notamment dans des défis sportifs.
 
-Utiliser l'appli pour l'inciter à courir
+Il est frustré car il fait souvent des challenges entre amis, mais il n'y a aucun endroit où il peut se comparer aux autres.
 
-Il est frustré car il fait souvent des challenges entre amis, mais il n'y a aucun endroit où il peut se comparer aux autres en équipe.
-
-Utilise l'application pour s'inciter mutuellement à marcher/courir
+Utilise WhatsApp pour partager ses défis avec ses amis.
 
 
 ### c) Les applications dérivées
