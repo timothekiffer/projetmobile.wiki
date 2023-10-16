@@ -23,13 +23,15 @@ Le nom : Challenge It!
 Le concept général est une application permettant à un groupe de se challenger via des défis à réaliser entre amis ou communauté.
 
 
-- possibilité de créer des groupes privés et publics
-- au sein de ses groupes, le créateur est admin. Il peut donner le titre admin à d'autre personnes.
-- Les groupes peuvent être privés (joignable sur invitation) ou publique et trouvable dans une liste de groupe disponible dans l'application
-- création des défis. Pour cela on doit renseigner un objectif, par exemple "Faire 500 pas en moins d'une minute".
-- les personnes au sein du groupe peuvent accepter un défi et si ils y arrivent, doivent mettre une photo de "preuve"
-- suite à cela, un admin analyse la photo et attribut à la personne des points si la mission est effectuée.
-- Un podium qui affiche les meilleurs participants.
+- Il est possible de créer des groupes privés et publics
+- Au sein d'un groupe, le créateur est admin. Il peut donner le titre admin à d'autre personnes.
+- Les groupes peuvent être privés (joignable sur invitation) ou publique et trouvable dans une liste de groupe disponible dans l'application.
+- L'admin du groupe peut créer des défis ou bien choisir des défis parmi une liste proposée par l'application.
+- Les personnes au sein du groupe peuvent participer à un défi, ils doivent ensuite mettre une photo ou une vidéo de "preuve".
+- Un admin analyse la preuve et peut valider ou rejeter le défi.
+- Chaque défi possède un nombre de point correspondant à sa difficulté.
+- Les points sont attribués à chaque personne qui réalise le défi.
+- Un podium affiche les meilleurs participants du groupe dans un classement.
 
 
 ### b) Les utilisateurs cibles
