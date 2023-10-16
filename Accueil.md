@@ -19,6 +19,16 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 
 ## 2) Informations générales
 ### a) Le concept
+
+- possibilité de créer des groupes privés de compétitions
+- au sein de ses groupes, le créateur est admin. Il peut donner le titre admin à d'autre gens.
+- Les groupes peuvent être privés (joignable sur invitation) ou publique et trouvable dans une liste de groupe disponible dans l'application
+- création des défis. Pour cela on doit renseigner un objectif, par exemple "Faire 500 pas en moins d'une minute".
+- les personnes au sein du groupe peuvent accepter un défi et si ils y arrivent, doivent mettre une photo de "preuve"
+- suite à cela, un admin analyse la photo et attribut à la personne des points si la mission est effectuée.
+- Un podium qui affiche les meilleurs participants.
+
+
 ### b) Les utilisateurs cibles
 
 Marc 22 ans Etudiant
