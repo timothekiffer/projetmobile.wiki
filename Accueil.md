@@ -22,10 +22,10 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 
 Le nom : Challenge It!
 
-Le concept général est une application permettant à un groupe de se challenger et de se lancer des défis entre amis ou communauté.
+Le concept général est une application permettant à un groupe de se challenger via des défis à réaliser entre amis ou communauté.
 
 
-- possibilité de créer des groupes privés de compétitions
+- possibilité de créer des groupes privés et publics
 - au sein de ses groupes, le créateur est admin. Il peut donner le titre admin à d'autre personnes.
 - Les groupes peuvent être privés (joignable sur invitation) ou publique et trouvable dans une liste de groupe disponible dans l'application
 - création des défis. Pour cela on doit renseigner un objectif, par exemple "Faire 500 pas en moins d'une minute".
