@@ -36,19 +36,19 @@ Le concept général est une application permettant à un groupe de se challenge
 
 ### b) Les utilisateurs cibles
 
-Marc 22 ans Etudiant
+Marc
+Étudiant
+22 ans
 Chicoutimi
-Faiit parti du BDE
+Fait parti du BDE
 Aime sortir, faire la fête
 Créatif
 
+Faire des défis entre amis et organiser des challenges de groupe.
 
+Il est frustré car il fait souvent des challenges entre amis, mais n'a aucun endroit où il peut noter les exploits de chacun et les challenges finissent vite par être oubliés.
 
-Utiliser l'appli pour faire des challenges entre amis.
-
-Il est frustré car il fait souvent des challenges entre amis, mais à aucun endroit il peut noter les exploit de chacun et ils finissent par oublier.
-
-Utilise l'appareil photo pour prendre en photo les exploits mais il n'existe pas d'endroit centralisé.
+Utilise l'appareil photo pour prendre en photo les exploits et son bloc-note pour noter les points, mais il n'existe pas d'endroit centralisé.
 
 
 David,40 ans, cadre supp
