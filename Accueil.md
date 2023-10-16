@@ -81,7 +81,7 @@ Application iOS pour atteindre des objectifs sportifs, suivre sa progression, af
 
 Application pour lancer des paris entre amis. Celui qui gagne le pari récupère de la monnaie virtuelle lui permettant d'obtenir des cadeaux.
 * Points Forts 👍 : L'aspect monnaie dans le jeu.
-* Points Faibles 👎 : Disponible uniquement sur Google Play Store. Peu connue.
+* Points Faibles 👎 : Disponible uniquement sur Google Play Store. Peu connue. Publicité dans le jeu.
 
 ### d) Notre valeur ajoutée
 
