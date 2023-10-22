@@ -33,6 +33,7 @@ Les fonctionnalités principales de l'application sont les suivantes :
 - Chaque défi possède un nombre de point correspondant à sa difficulté.
 - Les points sont attribués à chaque personne qui réalise le défi et dont la preuve a été validée.
 - Un podium affiche les meilleurs participants du groupe dans un classement.
+- Le système de géolocalisation du téléphone peut également être utilisé comme preuve.
 
 
 ### b) Les utilisateurs cibles
