@@ -20,22 +20,28 @@ Alexandre Pommarat est un dev web orienté dans son entreprise dans le domaine d
 
 Le nom : Challenge It!
 
-Le concept général est une application permettant à un groupe de se challenger via des défis à réaliser entre amis ou communauté.
+Le concept général est une application permettant de se challenger via des défis à réaliser entre amis ou communauté. S'amuser, se comparer, se motiver toute l'année au travers de défis avec tes amis ou des personnes du monde entier.
 
-
-- Il est possible de créer des groupes privés et publics
-- Au sein d'un groupe, le créateur est admin. Il peut donner le titre admin à d'autre personnes.
-- Les groupes peuvent être privés (joignable sur invitation) ou publique et trouvable dans une liste de groupe disponible dans l'application.
-- L'admin du groupe peut créer des défis ou bien choisir des défis parmi une liste proposée par l'application.
+Les fonctionnalités principales de l'application sont les suivantes : 
+- Possibilité de création de groupes privés et publics.
+- Au sein d'un groupe, le créateur est administrateur (il peut donner le titre admin à d'autre personnes du groupe).
+- Les groupes peuvent être joignable sur invitation ou par code (privés ou publics) ou disponible dans une liste de groupe dans l'application (uniquement publics).
+- L'administrateur peut ajouter ou supprimer des personnes du groupe.
+- L'administrateur du groupe peut créer des défis ou bien choisir des défis parmi une liste proposée par l'application.
 - Les personnes au sein du groupe peuvent participer à un défi, ils doivent ensuite mettre une photo ou une vidéo de "preuve".
-- Un admin analyse la preuve et peut valider ou rejeter le défi.
+- Un administrateur analyse la preuve et peut valider ou rejeter le défi du participant.
 - Chaque défi possède un nombre de point correspondant à sa difficulté.
-- Les points sont attribués à chaque personne qui réalise le défi.
+- Les points sont attribués à chaque personne qui réalise le défi et dont la preuve a été validée.
 - Un podium affiche les meilleurs participants du groupe dans un classement.
 
 
 ### b) Les utilisateurs cibles
 
+Les deux principales catégories de personnes que nous ciblons avec notre application sont : 
+1. les jeunes en recherche de challenge entre amis ou dans une plus large communauté
+2. les personnes voulant se motiver ensemble pour accomplir leurs objectifs
+
+Pour représenter les utilisateurs types nous avons construit deux persona : 
 Marc
 Étudiant
 22 ans
