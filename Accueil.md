@@ -91,9 +91,14 @@ Application pour lancer des paris entre amis. Celui qui gagne le pari récupère
 * Points Faibles 👎 : Disponible uniquement sur Google Play Store. Peu connue. Publicité dans le jeu.
 
 ### d) Notre valeur ajoutée
+Par rapport à nos concurrent, les défis peuvent être crées par tout le monde. De plus, chacun est libre ou non de les réaliser.
+Notre application ne se limite pas à un domaine comme le sport ou les soirées par exemple, se différenciant de nos concurrents et permettant d'attirer davantage de type d'utilisateurs différents. Notre application ne propose pas de notions d'argents ou de monnaie virtuels contrairement à Clapp, chose pouvant amener à des excès.
 
 ## 3) Informations techniques
 ### a) Le User Flow
 ### b) Le "Happy Path"
 ### c) Les croquis
 ### d) Un exemple de Wireframe
+Voici le lien vers notre wireframe cliquable : [wireframe](https://www.figma.com/proto/LxHGK0fChUX4NmKMl2ohsw/D%C3%A9fis?type=design&node-id=4-2&t=Kja3aus6dzBl9ASZ-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A2&mode=design)
+
+Le wireframe n'est pas le design définitif de notre application, il évolue au fur et à mesure du temps.
