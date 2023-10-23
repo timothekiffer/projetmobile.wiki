@@ -98,7 +98,7 @@ Notre application ne se limite pas à un domaine comme le sport ou les soirées 
 ## 3) Informations techniques
 ### a) Le User Flow
 Voici notre flux utilisateur représentant les différents chemins possibles de l'application avec les différents cas d'erreur que pourrait rencontrer l'utilisateur.
-![user flow](images/user_flow.png)
+![user flow](Images/croquis45.jpg)
 
 ### b) Le "Happy Path"
 Voici le chemin idéal (en rouge sur le diagramme) pour un utilisateur ayant déjà un compte dans l'application. Cela pourrait être un étudiant utilisant fréquemment l'application pour ajouter ses défis réalisés dans la semaine.
