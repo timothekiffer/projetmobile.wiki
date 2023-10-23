@@ -98,16 +98,21 @@ Notre application ne se limite pas à un domaine comme le sport ou les soirées 
 ## 3) Informations techniques
 ### a) Le User Flow
 Voici notre flux utilisateur représentant les différents chemins possibles de l'application avec les différents cas d'erreur que pourrait rencontrer l'utilisateur.
-![user flow](Images/croquis45.jpg)
+![user flow](Images/user_flow.png)
 
 ### b) Le "Happy Path"
 Voici le chemin idéal (en rouge sur le diagramme) pour un utilisateur ayant déjà un compte dans l'application. Cela pourrait être un étudiant utilisant fréquemment l'application pour ajouter ses défis réalisés dans la semaine.
+![happy path](Images/happy_path.png)
 
 ### c) Les croquis
 Voici nos croquis réalisés à main levée. Ils représentent les premiers jets de notre application.
 Les premiers croquis représentent le menu principal : 
+![croquis 1 2 3](Images/croquis123.jpg)
+![croquis 4 5](Images/croquis45.jpg)
 
 Les croquis suivants représentent la fonctionnalité permettant de valider ou rejeter le défi d'un participant : 
+![croquis 6 7 8](Images/croquis678.jpg)
+![croquis 9 10](Images/croquis910.jpg)
 
 ### d) Un exemple de Wireframe
 Voici le lien vers notre wireframe cliquable : [wireframe](https://www.figma.com/proto/LxHGK0fChUX4NmKMl2ohsw/D%C3%A9fis?type=design&node-id=4-2&t=Kja3aus6dzBl9ASZ-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A2&mode=design)
