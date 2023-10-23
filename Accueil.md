@@ -93,7 +93,7 @@ Application pour lancer des paris entre amis. Celui qui gagne le pari récupère
 ### d) Notre valeur ajoutée
 Notre application répond aux besoins des utilisateurs voulant se défier aux autres, se motiver, et garder une trace de leur performance, le tout en s'amusant. L'objectif est également de rassembler des gens dans des défis communs en offrant la possibilité aux utilisateurs de rejoindre des groupes publics qui vont toucher le monde entier.
 Par rapport à nos concurrent, les défis peuvent être crées par tout le monde. De plus, chacun est libre ou non de les réaliser.
-Notre application ne se limite pas à un domaine comme le sport ou les soirées par exemple, se différenciant de nos concurrents et permettant d'attirer davantage de type d'utilisateurs différents. Notre application ne propose pas de notions d'argents ou de monnaie virtuels contrairement à Clapp, chose pouvant amener à des excès.
+Notre application ne se limite pas à un domaine comme le sport ou les soirées par exemple, se différenciant de nos concurrents et permettant d'attirer davantage de type d'utilisateurs différents. Notre application ne propose pas de notion d'argent ou de monnaie virtuelle contrairement à Clapp, chose pouvant amener à des excès.
 
 ## 3) Informations techniques
 ### a) Le User Flow
