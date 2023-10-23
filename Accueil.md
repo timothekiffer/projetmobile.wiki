@@ -43,33 +43,9 @@ Les deux principales catégories de personnes que nous ciblons avec notre applic
 2. les personnes voulant se motiver ensemble pour accomplir leurs objectifs
 
 Pour représenter les utilisateurs types nous avons construit deux persona : 
-Marc
-Étudiant
-22 ans
-Chicoutimi
-Fait parti du BDE
-Aime sortir, faire la fête
-Créatif
-
-Faire des défis entre amis et organiser des challenges de groupe.
-
-Il est frustré car il fait souvent des challenges entre amis, mais n'a aucun endroit où il peut noter les exploits de chacun et les challenges finissent vite par être oubliés.
-
-Utilise l'appareil photo pour prendre en photo les exploits et son bloc-note pour noter les points.
-
-
-David
-Cadre supérieur
-40 ans
-New-York
-Aime prendre soin de lui et a l'esprit de compétition
-
-Challenger ses collègues notamment dans des défis sportifs.
-
-Il est frustré car il fait souvent des challenges entre amis, mais il n'y a aucun endroit où il peut se comparer aux autres.
-
-Utilise WhatsApp pour partager ses défis avec ses amis.
-
+![Persona Marc](https://github.com/timothekiffer/projetmobile/blob/main/Images/marc.png)
+***
+![Persona David](https://github.com/timothekiffer/projetmobile/blob/main/Images/david.png)
 
 ### c) Les applications dérivées
 1. Action ou Vérité
@@ -98,10 +74,12 @@ Notre application ne se limite pas à un domaine comme le sport ou les soirées 
 ## 3) Informations techniques
 ### a) Le User Flow
 Voici notre flux utilisateur représentant les différents chemins possibles de l'application avec les différents cas d'erreur que pourrait rencontrer l'utilisateur.
+
 ![user flow](https://github.com/timothekiffer/projetmobile/blob/main/Images/user_flow.png)
 
 ### b) Le "Happy Path"
 Voici le chemin idéal (en rouge sur le diagramme) pour un utilisateur ayant déjà un compte dans l'application. Cela pourrait être un étudiant utilisant fréquemment l'application pour ajouter ses défis réalisés dans la semaine.
+
 ![happy path](https://github.com/timothekiffer/projetmobile/blob/main/Images/happy_path.png)
 
 ### c) Les croquis
@@ -112,6 +90,7 @@ Les premiers croquis représentent le menu principal :
 ![croquis 45](https://github.com/timothekiffer/projetmobile/blob/main/Images/croquis45.jpg)
 
 Les croquis suivants représentent la fonctionnalité permettant de valider ou rejeter le défi d'un participant : 
+
 ![croquis 6 7 8](https://github.com/timothekiffer/projetmobile/blob/main/Images/croquis678.jpg)
 ![croquis 9 10](https://github.com/timothekiffer/projetmobile/blob/main/Images/croquis910.jpg)
 
