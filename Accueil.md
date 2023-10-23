@@ -91,13 +91,23 @@ Application pour lancer des paris entre amis. Celui qui gagne le pari récupère
 * Points Faibles 👎 : Disponible uniquement sur Google Play Store. Peu connue. Publicité dans le jeu.
 
 ### d) Notre valeur ajoutée
+Notre application répond aux besoins des utilisateurs voulant se défier aux autres, se motiver, et garder une trace de leur performance, le tout en s'amusant. L'objectif est également de rassembler des gens dans des défis communs en offrant la possibilité aux utilisateurs de rejoindre des groupes publics qui vont toucher le monde entier.
 Par rapport à nos concurrent, les défis peuvent être crées par tout le monde. De plus, chacun est libre ou non de les réaliser.
 Notre application ne se limite pas à un domaine comme le sport ou les soirées par exemple, se différenciant de nos concurrents et permettant d'attirer davantage de type d'utilisateurs différents. Notre application ne propose pas de notions d'argents ou de monnaie virtuels contrairement à Clapp, chose pouvant amener à des excès.
 
 ## 3) Informations techniques
 ### a) Le User Flow
+Voici notre flux utilisateur représentant les différents chemins possibles de l'application avec les différents cas d'erreur que pourrait rencontrer l'utilisateur.
+
 ### b) Le "Happy Path"
+Voici le chemin idéal (en rouge sur le diagramme) pour un utilisateur ayant déjà un compte dans l'application. Cela pourrait être un étudiant utilisant fréquemment l'application pour ajouter ses défis réalisés dans la semaine.
+
 ### c) Les croquis
+Voici nos croquis réalisés à main levée. Ils représentent les premiers jets de notre application.
+Les premiers croquis représentent le menu principal : 
+
+Les croquis suivants représentent la fonctionnalité permettant de valider ou rejeter le défi d'un participant : 
+
 ### d) Un exemple de Wireframe
 Voici le lien vers notre wireframe cliquable : [wireframe](https://www.figma.com/proto/LxHGK0fChUX4NmKMl2ohsw/D%C3%A9fis?type=design&node-id=4-2&t=Kja3aus6dzBl9ASZ-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A2&mode=design)
 
