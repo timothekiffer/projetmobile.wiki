@@ -98,3 +98,17 @@ Les croquis suivants représentent la fonctionnalité permettant de valider ou r
 Voici le lien vers notre wireframe cliquable : [wireframe](https://www.figma.com/proto/LxHGK0fChUX4NmKMl2ohsw/D%C3%A9fis?type=design&node-id=4-2&t=Kja3aus6dzBl9ASZ-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=4%3A2&mode=design)
 
 Le wireframe n'est pas le design définitif de notre application, il évolue au fur et à mesure du temps.
+
+## 4) Journal de conception (prototype alpha)
+### Évolution du concept de l'application et fonctionnalités
+Le concept global de l'application n'a pas changé. En effet, dans cette version alpha, nous avons développé les interfaces que nous avions définies au début dans notre wireframe. Bien que toutes les fonctionnalités ne soient pas encore toutes développées, nous suivons à la lettre ce que nous avions imaginé au départ. Les fonctionnalités de connexion et d'inscription sont utilisables, conformément à ce qui a été défini, à l'exception de la gestion des cas d'erreurs qui est actuellement manquante. Les fonctionnalités permettant de consulter un groupe, un défi, le classement, de créer un groupe et de créer un défi sont opérationnelles. En ce qui concerne l'attribution des points pour un défi nous avons imaginé deux possibilités : le créateur du défi fixe le nombre de point lui-même (ce que nous avons mis en place conformément au départ) ou bien chacun des membres du groupe vote pour un nombre de points et la moyenne constitue le nombre réel de point du défi.
+Les fonctionnalités manquantes : 
+- rejoindre un groupe
+- soumettre une preuve pour concourir au défi
+- mettre à jour le classement
+en tant qu'admin : 
+- valider/rejeter un défi
+- ajouter/supprimer un utilisateur
+- partager le rôle admin à quelqu'un
+- choisir des défis parmi une liste
+
