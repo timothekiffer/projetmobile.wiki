@@ -115,3 +115,7 @@ en tant qu'admin :
 - choisir des défis parmi une liste
 
 Le système de connexion et d'inscription fonctionne à l'aide des activités et de Firebase. Au démarrage de l'application, l'activité principale déclare un Intent qui va lancer l'activité de connexion. Une fois connecté, l'activité principale se charge de naviguer sur toutes les pages de l'application. Les interfaces composable sont regroupées dans le répertoire "component". Le composant MainNav permet de naviguer entre les différent composants grâce au NavHost et au NavController. Le fichier Screen.kt contient toutes les routes de l'application. Les ressources visuelles telles que les images sont stockées dans le répertoire "drawable" des ressources. Enfin, le répertoire "dataclass" contient les classes représentant nos collections dans Firebase. Nous avons utilisé la base de données Firestore pour stocker nos données.
+
+### Informations importantes pour l'installation et les tests
+Le code du prototype de l'application se trouve sur la branche [WikiProto](https://github.com/timothekiffer/projetmobile/tree/WikiProto).
+Il faut télécharger le code ou bien faire un git clone, ensuite il est important de changer le fichier "local.properties" par votre chemin contenant le SDK.
