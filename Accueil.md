@@ -114,3 +114,5 @@ en tant qu'admin :
 - partager le rôle admin à quelqu'un
 - choisir des défis parmi une liste
 
+Nous avions aussi prévu dans un coin de notre tête la possibilité d'utiliser différents type de connexion (google,facebook...) mais nous avons laissé tomber cette idée par manque de temps pour la mettre en place.
+
