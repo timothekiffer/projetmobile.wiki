@@ -148,5 +148,5 @@ Fonctionnalités manquantes par manque de temps :
 * Partager le rôle admin à un autre utilisateur
 
 Architecture : 
-![architecture](https://github.com/timothekiffer/projetmobile/blob/main/Images/archi.png)
+![architecture](https://github.com/timothekiffer/projetmobile/blob/main/Images/architecture.jpg)
 
