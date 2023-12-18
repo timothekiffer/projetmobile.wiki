@@ -120,3 +120,33 @@ Le système de connexion et d'inscription fonctionne à l'aide des activités et
 Le code du prototype de l'application se trouve sur la branche [WikiProto](https://github.com/timothekiffer/projetmobile/tree/WikiProto).
 Il faut télécharger le code ou bien faire un git clone, ensuite il est important de changer le fichier "local.properties" par votre chemin contenant le SDK.
 Lors des tests vous pourrez vous connecter ou vous inscrire. Pour l'inscription la gestion des cas d'erreur n'est pas fonctionnelle il faudra simplement de pas laisser de champ vide et renseigner un âge > 18 ans. Une fois inscrit vous êtes automatiquement redirigé vers la page d'accueil qui vous affichera la liste de tous les groupes de notre base de données. Pour l'instant les groupes ne sont pas liés aux utilisateurs. Vous pouvez ensuite consulter la liste des défis, vous verrez également la liste complète de notre base de données. Vous ne pourrez pas encore rejoindre un groupe mais vous pourrez ajouter un groupe privé ou public. Vous ne pourrez pas encore participer à un défi mais vous pourrez en créer un. Enfin, vous pourrez consulter le classement qui affiche pour l'instant une liste fictive d'utilisateur.
+
+## 5) Journal de conception final
+Le code final de l'application se trouve sur la branche main
+
+Fonctionnalités principales et utilisables :
+* Inscription et Connexion
+* Consulter ses groupes et leurs défis associés
+* Possibilité de rejoindre un groupe : privé ou public
+* Possibilité de créer un groupe
+* Le créateur est admin et il peut :
+1. supprimer des personnes du groupe
+2. créer un défi
+3. valider ou rejeter un défi
+* Un groupe peut être :
+1. privé (joignable sur invitation par code)
+2. public et trouvable dans la liste des groupes publiques de l’appli
+* Les personnes au sein du groupe peuvent participer à un défi
+* Chaque défi possède un nombre de point correspondant à sa difficulté.
+* Les points sont attribués à chaque personne qui réalise le défi.
+* Un classement est disponible affichant les meilleurs participants du groupe.
+
+Fonctionnalités manquantes par manque de temps : 
+* Mise à jour du classement
+* Possibilité de choisir des défis parmi une liste proposée par l'application
+* Participer à un défi en soumettant une photo ou une vidéo
+* Partager le rôle admin à un autre utilisateur
+
+Architecture : 
+![architecture](https://github.com/timothekiffer/projetmobile/blob/main/Images/archi.jpg)
+
